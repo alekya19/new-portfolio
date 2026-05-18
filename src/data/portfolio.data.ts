@@ -9,7 +9,7 @@ export const PORTFOLIO = {
     github: "https://github.com/alekya19",
     linkedin: "https://www.linkedin.com/in/sai-alekya/",
     email: "mailto:saialekyag@gmail.com",
-    resumeUrl: "assets/resume.pdf"
+    resumeUrl: "assets/SAI ALEKYA GONTINA _resume_2_4.docx"
   },
 
   highlights: [
