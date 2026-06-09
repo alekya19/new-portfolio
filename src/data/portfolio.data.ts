@@ -9,7 +9,7 @@ export const PORTFOLIO = {
     github: "https://github.com/alekya19",
     linkedin: "https://www.linkedin.com/in/sai-alekya/",
     email: "mailto:saialekyag@gmail.com",
-    resumeUrl: "assets/SAI ALEKYA GONTINA _resume_2_4.docx"
+    resumeUrl: "assets/SAI ALEKYA GONTINA _resume_5_29.docx"
   },
 
   highlights: [
@@ -28,7 +28,7 @@ export const PORTFOLIO = {
     {
       title: "Senior Angular Developer",
       company: "LTIMindtree / Client Projects",
-      period: "2024 — Present",
+      period: "2025 — 2026",
       points: [
         "Owned Angular feature delivery end-to-end: UI architecture, state management, reusable components, and API integration.",
         "Improved performance via lazy loading, bundle optimization, and rendering fixes for complex screens.",
@@ -38,7 +38,7 @@ export const PORTFOLIO = {
     {
       title: "Angular Developer",
       company: "Mitchell Martin / Bank of America",
-      period: "2022 — 2024",
+      period: "2023 — 2024",
       points: [
         "Built internal enterprise UI modules and dashboards with Angular and TypeScript.",
         "Integrated Spring Boot APIs, improved reliability with robust UI error states and logging.",
@@ -52,15 +52,29 @@ export const PORTFOLIO = {
       name: "Modern Portfolio (Angular + GSAP + Three)",
       description: "This portfolio with smooth scroll, scroll animations, and interactive hero background.",
       tech: ["Angular", "GSAP", "Lenis", "Three.js"],
-      live: "https://YOUR_SITE",
+      live: "https://sai-alekya.vercel.app/",
       repo: "https://github.com/YOUR_GITHUB/sai-portfolio"
     },
+    // {
+    //   name: "Analytics Dashboard",
+    //   description: "Interactive dashboard with filters, KPIs, and trend views.",
+    //   tech: ["Angular", "REST", "SQL", "Java/Spring Boot"],
+    //   live: "",
+    //   repo: ""
+    // }
     {
-      name: "Analytics Dashboard",
-      description: "Interactive dashboard with filters, KPIs, and trend views.",
-      tech: ["Angular", "REST", "SQL", "Java/Spring Boot"],
-      live: "",
-      repo: ""
-    }
+  name: "Banking Loan Management System",
+  description: "Production-style full-stack banking application designed with enterprise architecture principles, supporting loan lifecycle management, authentication and authorization, customer onboarding, document uploads, and analytics.",
+  tech: [
+    "Angular",
+    "Spring Boot",
+    "PostgreSQL",
+    "JWT",
+    "AWS S3",
+    "Docker"
+  ],
+  // live: "",
+  repo: "https://github.com/alekya19/banking-loan-management-system"
+}
   ]
 };

@@ -30,7 +30,7 @@ import gsap from "gsap";
       <div class="content">
   <!-- LEFT -->
   <div class="left">
-    <div class="kicker reveal" #introItem>✨ Available for impactful UI + analytics work</div>
+    <div class="kicker reveal" #introItem>✨ Available for Enterprise Frontend & Full-Stack Development</div>
 
     <h1 class="title reveal" #introItem>
       Hi, I’m <span class="grad">{{ data.name }}</span>.<br />
