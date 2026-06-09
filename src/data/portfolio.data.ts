@@ -38,7 +38,7 @@ export const PORTFOLIO = {
     {
       title: "Angular Developer",
       company: "Mitchell Martin / Bank of America",
-      period: "2023 — 2024",
+      period: "2023 — 2025",
       points: [
         "Built internal enterprise UI modules and dashboards with Angular and TypeScript.",
         "Integrated Spring Boot APIs, improved reliability with robust UI error states and logging.",
